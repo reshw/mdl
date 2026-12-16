@@ -1,0 +1,4 @@
+# 모든 변경은 저장소 소유자의 승인 후 main에 반영됩니다.
+# (브랜치 보호에서 "Require review from Code Owners"를 켜야 적용됩니다.)
+*           @reshw
+/partner/   @reshw
